@@ -7,7 +7,7 @@
 
 ## Try this Feature
 
-You can try it with [`tests/tools_example.py`](https://github.com/iwamot/collmbo/blob/main/tests/tools_example.py).
+You can try it with [`tests/tools_example.py`](https://github.com/iwamot/collmbo/blob/main/tests/tools_example.py). This sample returns weather information for a given city.
 
 ```sh
 $ cat env

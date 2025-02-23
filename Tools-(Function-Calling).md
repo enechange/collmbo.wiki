@@ -1,5 +1,3 @@
-# Tools (Function Calling)
-
 ## Usage
 
 1. Create a Python module with your tools.

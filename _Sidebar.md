@@ -8,3 +8,5 @@
   - **[[Slack‐friendly formatting]]**
   - **[[Image input]]**
   - **[[PDF input]]**
+- **Configuration**
+  - **[[Optional Settings]]**

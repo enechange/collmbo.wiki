@@ -1,1 +1,7 @@
-Welcome to Collmbo wiki!
+## Feature Pages
+
+- **[[Tools (Function Calling)]]** - Extends functionality with function calling.
+- **[[Custom callbacks]]** - Hooks into requests and responses for custom processing.
+- **[[Redaction]]** - Masks sensitive information before sending requests.
+- **[[Image input]]** - Enables AI models to analyze uploaded images.
+- **[[PDF input]]** - Enables AI models to analyze uploaded PDFs.

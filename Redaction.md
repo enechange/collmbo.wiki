@@ -1,6 +1,6 @@
 ## Usage
 
-Set `true` in the environment variable `REDACTION_ENABLED`.
+To enable redaction, set `true` in the environment variable `REDACTION_ENABLED`.
 
 Redaction patterns can be customized using [environment variables](#environment-variables).
 

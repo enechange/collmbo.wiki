@@ -10,3 +10,7 @@
 - **[[Slack‐friendly formatting]]** - Formats messages for better readability in Slack.
 - **[[Image input]]** - Enables AI models to analyze uploaded images.
 - **[[PDF input]]** - Enables AI models to analyze uploaded PDFs.
+
+## Configuration
+
+- **[[Optional Settings]]** - You can customize Collmbo's default behavior.

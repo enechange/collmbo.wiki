@@ -1,4 +1,8 @@
-## Feature Pages
+## Setup
+
+- **[[Creating a Slack App]]** - You need to create a Slack app before using Collmbo.
+
+## Features
 
 - **[[Tools (Function Calling)]]** - Extends functionality with function calling.
 - **[[Custom callbacks]]** - Hooks into requests and responses for custom processing.

@@ -5,5 +5,6 @@
   - **[[Tools (Function Calling)]]**
   - **[[Custom callbacks]]**
   - **[[Redaction]]**
+  - **[[Slack‐friendly formatting]]**
   - **[[Image input]]**
   - **[[PDF input]]**

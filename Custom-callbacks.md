@@ -7,7 +7,7 @@
 
 ## Try this Feature
 
-You can try it with [`tests/callback_example.py`](https://github.com/iwamot/collmbo/blob/main/tests/callback_example.py). This sample logs requests to the model.
+You can try it with [`examples/callback_handler.py`](https://github.com/iwamot/collmbo/blob/main/examples/callback_handler.py). This sample logs requests to the model.
 
 ```sh
 $ cat env
@@ -15,7 +15,7 @@ SLACK_APP_TOKEN=xapp-1-...
 SLACK_BOT_TOKEN=xoxb-...
 OPENAI_API_KEY=sk-...
 LITELLM_MODEL=gpt-4o
-LITELLM_CALLBACK_MODULE_NAME=tests.callback_example
+LITELLM_CALLBACK_MODULE_NAME=examples.callback_handler
 
 $ docker run -it --env-file ./env ghcr.io/iwamot/collmbo:latest-slim
 ```

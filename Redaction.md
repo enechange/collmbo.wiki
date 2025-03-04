@@ -16,7 +16,7 @@ REDACTION_ENABLED=true
 REDACT_USER_DEFINED_PATTERN=\bsensitive string\b
 
 # Here, logging is enabled to check the effect of redaction
-LITELLM_CALLBACK_MODULE_NAME=tests.callback_example
+LITELLM_CALLBACK_MODULE_NAME=examples.callback_handler
 
 $ docker run -it --env-file ./env ghcr.io/iwamot/collmbo:latest-slim
 ```

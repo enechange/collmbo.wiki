@@ -10,7 +10,7 @@
 - **[[Slack‐friendly formatting]]** - Formats messages for better readability in Slack.
 - **[[Image input]]** - Enables AI models to analyze uploaded images.
 - **[[PDF input]]** - Enables AI models to analyze uploaded PDFs.
-- **[[Prompt caching]]** - May help reduce costs by reusing context (Anthropic, Amazon Bedrock).
+- **[[Prompt caching]]** - May help reduce costs by reusing context (Anthropic Claude, Amazon Bedrock).
 
 ## Configuration
 

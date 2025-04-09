@@ -8,5 +8,6 @@
   - **[[Slack‐friendly formatting]]**
   - **[[Image input]]**
   - **[[PDF input]]**
+  - **[[Prompt caching]]**
 - **Configuration**
   - **[[Optional Settings]]**

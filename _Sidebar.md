@@ -2,6 +2,7 @@
 - **Setup**
   - **[[Creating a Slack App]]**
 - **Features**
+  - **[[MCP Tools]]**
   - **[[Tools (Function Calling)]]**
   - **[[Custom callbacks]]**
   - **[[Redaction]]**

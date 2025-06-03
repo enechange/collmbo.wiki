@@ -4,6 +4,7 @@
 
 ## Features
 
+- **[[MCP Tools]]** - Extends functionality with MCP server.
 - **[[Tools (Function Calling)]]** - Extends functionality with function calling.
 - **[[Custom callbacks]]** - Hooks into requests and responses for custom processing.
 - **[[Redaction]]** - Masks sensitive information before sending requests.
@@ -14,4 +15,4 @@
 
 ## Configuration
 
-- **[[Optional Settings]]** - You can customize Collmbo's default behavior.
+- **[[Optional Settings]]** - Customize Collmbo's default behavior.

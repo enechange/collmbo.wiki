@@ -13,7 +13,7 @@ OPENAI_API_KEY=sk-...
 LITELLM_MODEL=bedrock/anthropic.claude-3-5-sonnet-20241022-v2:0
 PDF_FILE_ACCESS_ENABLED=true
 
-$ docker run -it --env-file ./env ghcr.io/iwamot/collmbo:latest-full
+$ docker run -it --env-file ./env ghcr.io/iwamot/collmbo:latest
 ```
 
 > ![](https://github.com/user-attachments/assets/181a5400-3d6c-4daf-aa64-7d7cdd4cfaee)

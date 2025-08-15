@@ -15,5 +15,5 @@ OPENAI_API_KEY=sk-...
 LITELLM_MODEL=gpt-4o
 MCP_SERVER_URL=https://example.com/mcp|https://example.org/servers/A/mcp|https://example.org/servers/B/mcp
 
-$ docker run -it --env-file ./env ghcr.io/iwamot/collmbo:latest-slim
+$ docker run -it --env-file ./env ghcr.io/iwamot/collmbo:latest
 ```

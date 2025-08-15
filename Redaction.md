@@ -18,7 +18,7 @@ REDACT_USER_DEFINED_PATTERN=\bsensitive string\b
 # Here, logging is enabled to check the effect of redaction
 LITELLM_CALLBACK_MODULE_NAME=examples.callback_handler
 
-$ docker run -it --env-file ./env ghcr.io/iwamot/collmbo:latest-slim
+$ docker run -it --env-file ./env ghcr.io/iwamot/collmbo:latest
 ```
 
 Sensitive strings in the message will be masked before being sent to the model.

@@ -17,7 +17,7 @@ OPENAI_API_KEY=sk-...
 LITELLM_MODEL=gpt-4o
 LITELLM_TOOLS_MODULE_NAME=examples.tools
 
-$ docker run -it --env-file ./env ghcr.io/iwamot/collmbo:latest-slim
+$ docker run -it --env-file ./env ghcr.io/iwamot/collmbo:latest
 ```
 
 > ![](https://github.com/user-attachments/assets/d48a44fd-56fa-43c7-a0de-567ba03088b5)

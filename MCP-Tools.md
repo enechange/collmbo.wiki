@@ -21,7 +21,7 @@ SLACK_BOT_TOKEN=xoxb-...
 OPENAI_API_KEY=sk-...
 LITELLM_MODEL=gpt-4o
 
-# docker run -it --env-file ./env -v ./config:/app/config ghcr.io/iwamot/collmbo:latest
+$ docker run -it --env-file ./env -v ./config:/app/config ghcr.io/iwamot/collmbo:latest
 ```
 
 ## Note
